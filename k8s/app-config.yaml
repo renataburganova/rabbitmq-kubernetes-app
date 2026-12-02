@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: rabbitmq-app-config
+data:
+  RABBITMQ_URL: "amqp://app:appsecret@rabbitmq:5672/%2F"
+  PRODUCER_INTERVAL: "5"
